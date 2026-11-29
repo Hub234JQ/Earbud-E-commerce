@@ -1,0 +1,173 @@
+/* Style for every page */
+  body{
+      --bs-body-bg: #E2EFDE;
+      font-family: Arial, Helvetica, sans-serif;
+      margin: 0;
+      padding: 0;
+  }
+
+
+  /* navigation bar */
+  .custom-navbar {
+      top:0;
+      background-color: #AFD0BF;
+      text-align: center;
+      margin: auto;
+      width: 100%;
+      position: fixed;
+  }
+
+
+  /* navigation button when screen in mobile size */
+  .nav-button {
+    border: none;
+    background-color: transparent;
+    transition: all 0.3s;
+    text-decoration-line: none;
+    color: black;
+    margin-top:5px;
+  }
+  .nav-button:hover {
+    background-color: green;
+    color:white;
+  }
+  /* cart icon */
+  .cart:hover{
+    opacity: 0.5;
+  }
+  /* search bar */
+  .search{
+    width: 50%;
+  }
+  /* banner */
+  .banner{
+    width: 100%;
+  }
+
+
+/* home page product */
+  .image_item{
+    text-align: center;
+    border: 5px solid #AFD0BF;
+    background-color: white;
+    margin-top:20px;
+    height: 99%;
+  }
+  /* image */
+  .image{
+    width:95%;
+  }
+  /* text h4 */
+  h4{
+    padding: 1px;
+    margin: 0;
+    margin-bottom: 5px;
+    font-size: 25px;
+  }
+  /* text p */
+  p{
+    padding: 5px;
+    margin: 10px 0;
+    font-weight: bold;
+  }
+  /* product: button for more info */
+  .more_info{
+    color: black;
+    background-color: #AFD0BF;
+    border-radius: 7px;
+    padding:8px;
+    text-decoration-line: none;
+  }
+  .more_info:hover{
+    background-color: green;
+    color:white;
+  }
+
+  /* product: buy button */
+  .buy_button{
+    color: black;
+    background-color: #AFD0BF;
+    border-radius: 10px;
+    padding:15px;
+    text-decoration-line: none;
+    margin-left:50%;
+    margin-bottom: 100px;
+  }
+  .buy_button:hover{
+    background-color: green;
+    color:white;
+  }
+
+
+/* footer */
+  footer{
+    background-color: #808F87;
+    padding: 20px;
+    text-align: center;
+    margin-top:50px;
+  }
+  footer p{
+    margin-bottom: 10px;
+    color:white;
+  }
+  /* Style all font awesome icons */
+  .fa{
+    padding: 20px;
+    width: 60px;
+    margin: auto;
+    text-align: center;
+    text-decoration: none;
+  }
+  /* Add a hover effect if you want */
+  .fa:hover{
+    opacity: 0.7;
+  }
+  /* footer: Youtube */
+  .fa-youtube{
+    color: #bb0000;
+  }
+  .fa-youtube:hover{
+    color: #ff0000;
+  }
+  /* footer: Facebook */
+  .fa-facebook{
+    color: #2268ff;
+  }
+  .fa-facebook:hover{
+    color: #3B5998;
+  }
+  /* footer: Twitter */
+  .fa-twitter{
+    color: #55ACEE;
+  }
+  .fa-twitter:hover{
+    color: #abdaff;
+  }
+  /* footer: Horizontal line */
+  .line{
+    border-bottom: 5px solid white;
+    margin-top: 5px;
+    width: 90%;
+    margin:auto;
+  }
+  /* footer: text link */
+  #container_link{
+    padding-top:10px;
+    display: flex;
+  }
+  .link{
+    color:white;
+  }
+  .link:hover{
+    color:black;
+  }
+  .div_link{
+    margin: auto;
+    padding: 5px;
+  }
+  .link_top{
+    color: white;
+  }
+  .link_top:hover{
+    color:#AFD0BF;
+  }
