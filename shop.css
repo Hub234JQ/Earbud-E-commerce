@@ -250,3 +250,32 @@ legend{ padding: 0 .4rem; font-weight: 700; font-family: var(--display); }
 
 /* Comfortable tap targets */
 .card__more{ display: inline-block; padding: .45rem 0; }
+
+/* ---------- UI polish pass ---------- */
+.footer a.brand{ display: inline-flex; align-items: center; gap: .55rem; padding: 0; color: var(--text); }
+.footer__bottom{ align-items: center; }
+.prose > h2:first-child{ margin-top: 0; }
+.prose .team{ padding: 0; grid-template-columns: repeat(4, 1fr); }
+.page-head h1{ margin-bottom: .35em; }
+@media (max-width: 760px){ .prose .team{ grid-template-columns: 1fr 1fr; } }
+/* rows of 3 so 6 products fill two full rows */
+@media (min-width: 961px){ #products{ grid-template-columns: repeat(3, 1fr); gap: 1.4rem; } }
+/* cart thumbnails: the multiply blend darkened them on the dark theme */
+.line img{ mix-blend-mode: normal; }
+/* contact: form + side panel */
+.contact{ display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 2.5rem; align-items: start; }
+.contact .form{ max-width: none; }
+.aside{ margin-top: 32px; padding: 1.3rem; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); position: sticky; top: 88px; }
+.aside h2{ font-size: 1.1rem; }
+.aside ul{ list-style: none; padding: 0; margin: 0 0 1rem; display: grid; gap: .8rem; }
+.aside li{ display: grid; grid-template-columns: 28px 1fr; gap: .5rem; color: var(--muted); font-size: .92rem; }
+.aside li b{ display: block; color: var(--text); font-weight: 600; }
+.aside .ic{ display: grid; place-items: center; width: 28px; height: 28px; border-radius: 8px; background: var(--accent-soft); color: var(--accent); font-size: .9rem; }
+@media (max-width: 960px){ .contact{ grid-template-columns: 1fr; gap: 0; } .aside{ position: static; } }
+/* phone hero: two product tiles instead of four, so products show sooner */
+@media (max-width: 760px){
+	.hero{ padding: 36px 0 24px; }
+	.hero__art{ margin-top: .5rem; }
+	.hero__art .tile:nth-child(n+3){ display: none; }
+	.hero__art .tile{ translate: none !important; padding: 10px; }
+}
