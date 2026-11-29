@@ -247,3 +247,6 @@ legend{ padding: 0 .4rem; font-weight: 700; font-family: var(--display); }
 	.line__side{ grid-column: 1 / -1; flex-direction: row; justify-content: space-between; align-items: center; }
 }
 @media (prefers-reduced-motion: reduce){ *{ animation: none !important; transition: none !important; scroll-behavior: auto !important; } }
+
+/* Comfortable tap targets */
+.card__more{ display: inline-block; padding: .45rem 0; }
