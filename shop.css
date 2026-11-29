@@ -296,3 +296,5 @@ legend{ padding: 0 .4rem; font-weight: 700; font-family: var(--display); }
 	.tag--warn{ top: auto; bottom: .5rem; left: auto; right: .5rem; }
 }
 @media (min-width: 961px){ .hero__art{ max-width: 440px; justify-self: end; } }
+/* keep focused / scrolled-to elements clear of the sticky header */
+html{ scroll-padding-top: 84px; }
